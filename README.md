@@ -2,6 +2,8 @@
 
 # Scalelist MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-scalelist-dev-scalelist-mcp-server-275bce55/badge.svg)](https://www.tensorblock.co/mcp/servers/github-scalelist-dev-scalelist-mcp-server-275bce55)
+
 Find B2B leads with verified work emails and mobile numbers, right inside Claude, ChatGPT, Cursor or any MCP client.
 
 Scalelist is an AI lead finder. This is its official remote MCP server. Your assistant can size an audience for free, pull the matching people, then get their verified work emails and mobile numbers. Credits are spent only when something is found.
